@@ -1,5 +1,21 @@
 # React + TypeScript + Vite
 
+## 推奨 Node.js バージョン
+
+Vite 7 系では Node.js `>=20.19.0 <21` または `>=22.12.0` が必須です。  
+現在の環境が `22.11.0` だと `npm run build` で警告が出るため、以下のいずれかで対応してください。
+
+1. **nvm などのバージョンマネージャーを利用する**  
+   ```bash
+   nvm install 22.12.0
+   nvm use 22.12.0
+   ```
+   もしくは `20.19.0` を指定してください。リポジトリには `.nvmrc` を追加しているので `nvm use` だけで揃えられます。
+2. **Node.js を直接アップデートする**  
+   [Node.js ダウンロードページ](https://nodejs.org/) から LTS に該当する `20.19.0` 以上、または `22.12.0` 以上を取得します。
+
+`package.json` の `engines` にも同じ条件を記載しているため、`npm`/`pnpm` 利用時に不整合があると警告されます。
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
